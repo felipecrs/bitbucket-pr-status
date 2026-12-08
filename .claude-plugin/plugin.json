@@ -1,0 +1,19 @@
+{
+  "name": "bitbucket-pr-status",
+  "version": "0.1.0",
+  "description": "Shows the checkout's open Bitbucket pull request above the prompt: title, approvals, changes requested and CI status, refreshed every minute.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "bitbucket_username": {
+      "type": "string",
+      "title": "Bitbucket username",
+      "description": "Your Bitbucket Cloud username; with the token below it is sent as Basic auth. Leave empty to send the token as a Bearer header (repository or workspace access token)."
+    },
+    "bitbucket_token": {
+      "type": "string",
+      "title": "Bitbucket API token",
+      "description": "An app password or access token for api.bitbucket.org, sent as Basic auth with the username above, or as a Bearer header without it. Stored in secure storage, never in a file. With both options empty, the band falls back to the git credential helper's stored credential for bitbucket.org.",
+      "sensitive": true
+    }
+  }
+}

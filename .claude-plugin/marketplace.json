@@ -1,0 +1,5 @@
+{
+  "name": "bitbucket-pr-status",
+  "owner": { "name": "Felipe Santos" },
+  "plugins": [{ "name": "bitbucket-pr-status", "source": "./" }]
+}
